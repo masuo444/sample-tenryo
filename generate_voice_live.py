@@ -10,7 +10,7 @@ import os
 import time
 
 # ElevenLabs設定
-API_KEY = "sk_9f8320f53fac267ccbe7bcdd7aa36b691e993c13ad2f2f1e"
+API_KEY = "<ELEVENLABS_API_KEY>"
 # 日本語対応の男性ボイス（執事風）
 VOICE_ID = "pqHfZKP75CvOlQylNhV4"  # Bill - 落ち着いた男性声
 
